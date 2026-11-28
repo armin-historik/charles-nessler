@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.charles-nessler.com/sitemap.xml
